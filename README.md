@@ -1,2 +1,3 @@
-# cognition-for-allstate
-Why Cognition for Allstate: customer-facing overview (static site)
+# Why Cognition for Allstate
+
+Customer-facing overview, built from public sources. Static site: `index.html`.
